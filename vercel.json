@@ -1,0 +1,117 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "src",
+  "headers": [
+    {
+      "source": "/(.*)\\.(md|txt)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/raw/a1/:topic/:lesson(bai-\\d+)/:file",
+      "destination": "/books/marugoto-a1/:lesson/:file",
+      "permanent": true
+    },
+    {
+      "source": "/raw/a2-1/:topic/:lesson(bai-\\d+)/:file",
+      "destination": "/books/marugoto-a2-1/:lesson/:file",
+      "permanent": true
+    },
+    {
+      "source": "/raw/a1/:topic/kien-thuc-bo-sung-1/:file",
+      "destination": "/courses/jn5v-hcm26-07/ktbs-1/:file",
+      "permanent": true
+    },
+    {
+      "source": "/raw/a1/:topic/kien-thuc-bo-sung-2/:file",
+      "destination": "/courses/jn5v-hcm26-07/ktbs-2/:file",
+      "permanent": true
+    },
+    {
+      "source": "/raw/a1/:topic/kien-thuc-bo-sung-3/:file",
+      "destination": "/courses/jn5v-hcm26-07/ktbs-3/:file",
+      "permanent": true
+    },
+    {
+      "source": "/syllabus.md",
+      "destination": "/courses/jn5v-hcm26-07/syllabus.md",
+      "permanent": true
+    },
+    {
+      "source": "/fundamentals-cores.md",
+      "destination": "/jlpt/n5/fundamentals-cores.md",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a1/topic-02-toi.html",
+      "destination": "/books/marugoto-a1/topic-02.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a1/topic-03-do-an.html",
+      "destination": "/books/marugoto-a1/topic-03.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a1/topic-04-nha-cua.html",
+      "destination": "/books/marugoto-a1/topic-04.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a1/topic-05-sinh-hoat.html",
+      "destination": "/books/marugoto-a1/topic-05.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a1/topic-06-ngay-nghi-1.html",
+      "destination": "/books/marugoto-a1/topic-06.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a1/topic-07-pho-phuong.html",
+      "destination": "/books/marugoto-a1/topic-07.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a1/topic-08-mua-sam.html",
+      "destination": "/books/marugoto-a1/topic-08.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a1/topic-09-ngay-nghi-2.html",
+      "destination": "/books/marugoto-a1/topic-09.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a2-1/topic-01-toi-va-gia-dinh.html",
+      "destination": "/books/marugoto-a2-1/topic-01.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a2-1/topic-02-cac-mua-va-thoi-tiet.html",
+      "destination": "/books/marugoto-a2-1/topic-02.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a2-1/topic-03-thanh-pho-cua-toi.html",
+      "destination": "/books/marugoto-a2-1/topic-03.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a2-1/topic-04-di-ra-ngoai.html",
+      "destination": "/books/marugoto-a2-1/topic-04.html",
+      "permanent": true
+    },
+    {
+      "source": "/ui/a2-1/topic-05-ngon-ngu-va-van-hoa-nuoc-ngoai.html",
+      "destination": "/books/marugoto-a2-1/topic-05.html",
+      "permanent": true
+    }
+  ]
+}

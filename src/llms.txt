@@ -1,0 +1,185 @@
+# 一緒 Issho — học tiếng Nhật cùng AI
+
+> Ghi chú học tiếng Nhật viết bằng tiếng Việt, theo giáo trình Marugoto (A1, A2-1) và các khóa học đã tham gia (hiện tại: khóa Japanese N5 (JF A2-1.1)). Ghi chú xếp theo giáo trình → topic → bài; mỗi khóa học có lịch học, bài test và các buổi Kiến thức bổ sung riêng. Tất cả ghi chú là file Markdown dạng văn bản thuần.
+
+Cách tổ chức:
+
+- `books/<giáo trình>/bai-NN/` là một bài của giáo trình (`books/marugoto-a1/` là Marugoto A1, Bài 1–18; `books/marugoto-a2-1/` là Marugoto A2-1, Bài 1–10). Số bài bắt đầu lại từ 1 ở mỗi giáo trình, nên `books/marugoto-a2-1/bai-04/` khác với `books/marugoto-a1/bai-04/`. Các file có thể có:
+  - `tu-vung.md`: từ vựng chi tiết, cột Từ vựng, Trọng âm, Phiên âm Romaji, Ý nghĩa, Loại từ. Cột Trọng âm: ￢ là chỗ cao độ hạ xuống; ￣ là giữ cao độ ngang (không hạ).
+  - `kanji.md`: cột Kanji, Âm Hán Việt, Onyomi, Kunyomi, Ý nghĩa, Ví dụ.
+  - `rikai.md`: ngữ pháp kèm mẫu câu.
+  - `tu-vung-tong-hop.md`: danh sách từ vựng tổng hợp của bài (chỉ có Từ vựng và Ý nghĩa; từ in **đậm** là từ quan trọng).
+- `books/<giáo trình>/topic-NN.html`: toàn bộ ghi chú của một topic trên một trang.
+- `courses/<khóa học>/`: trang khóa học (lịch học từng buổi, bài test), syllabus, và `ktbs-N/` là buổi Kiến thức bổ sung (N) của khóa đó (cùng loại file như một bài).
+- `jlpt/<cấp độ>/`: tài liệu ôn tập tổng hợp theo cấp độ JLPT.
+
+Cách đọc tài liệu này (dành cho AI):
+
+1. Mọi link bên dưới bắt đầu bằng `/` (không có tên miền). Ghép link với địa chỉ của trang web nơi bạn mở file này (ví dụ link `/books/marugoto-a1/bai-15/rikai.md` trên trang `https://<tên miền>/llms.txt` là `https://<tên miền>/books/marugoto-a1/bai-15/rikai.md`).
+2. Tìm theo bài: link của bài có dạng cố định `/books/<giáo trình>/bai-NN/<file>.md` (NN có 2 chữ số), hoặc tìm mục `## <Giáo trình> · Topic …` chứa bài đó.
+   Tìm theo ngày: mở trang khóa học (mục `## Khóa học: …`); bảng lịch học ghi mỗi buổi học bài nào, kèm link.
+   Ôn thi: mỗi bài test có một trang liệt kê các bài đã học trước bài test đó.
+3. Mỗi bài theo thứ tự: Từ vựng → Kanji → Ngữ pháp → Từ vựng tổng hợp.
+4. Nếu không mở được một link `.md`, mở trang "Toàn bộ … trên một trang" của topic hoặc buổi Kiến thức bổ sung đó. Mỗi phần có dòng `Nguồn: <URL>`; tìm đúng URL đó trong trang để đọc phần tương ứng.
+5. Khi học cùng người dùng: chỉ dùng nội dung trong các file này (không tự bịa từ vựng hay ngữ pháp), và trả lời bằng tiếng Việt.
+
+## Khóa học: Japanese N5 (JF A2-1.1) — lớp JN5V_HCM26_07
+
+21/09/2026 – 22/02/2027, trình độ N5, đang học. Trang khóa học có lịch học từng buổi (kèm link bài học của buổi đó) và các bài test.
+
+- [Trang khóa học: lịch học, bài test](/courses/jn5v-hcm26-07/): 63 buổi
+- [Syllabus](/courses/jn5v-hcm26-07/syllabus.md): thông tin khóa học, mục tiêu, nội dung, phân bổ thời lượng, cách đánh giá, giáo trình và link tham khảo
+- [Test giữa khóa 1 — 13/11/2026](/courses/jn5v-hcm26-07/test-giua-khoa-1.html): các bài đã học trước bài test: A1 Bài 3–10; KTBS 1–2
+- [Test giữa khóa 2 — 25/12/2026](/courses/jn5v-hcm26-07/test-giua-khoa-2.html): các bài đã học trước bài test: A1 Bài 11–18; KTBS 3–4
+- [Test cuối khóa — 22/02/2027](/courses/jn5v-hcm26-07/test-cuoi-khoa.html): các bài đã học trước bài test: A2-1 Bài 1–10; KTBS 5–6
+- [Kiến thức bổ sung 1 — toàn bộ trên một trang](/courses/jn5v-hcm26-07/ktbs-1.html)
+- [Kiến thức bổ sung 1 — Ngữ pháp](/courses/jn5v-hcm26-07/ktbs-1/rikai.md): これ／それ／あれは Nです; この／その／あの + N; N の N です; Vます
+- [Kiến thức bổ sung 2 — toàn bộ trên một trang](/courses/jn5v-hcm26-07/ktbs-2.html)
+- [Kiến thức bổ sung 2 — Ngữ pháp](/courses/jn5v-hcm26-07/ktbs-2/rikai.md): N で Vます; cách đếm (かぞえかた); …は いくら ですか; …かかります
+- [Kiến thức bổ sung 3 — toàn bộ trên một trang](/courses/jn5v-hcm26-07/ktbs-3.html)
+- [Kiến thức bổ sung 3 — Từ vựng](/courses/jn5v-hcm26-07/ktbs-3/tu-vung.md): 19 từ — số lần, khoảng thời gian, du lịch, về quê, どうして, だけ, ぜんぜん
+- [Kiến thức bổ sung 3 — Kanji](/courses/jn5v-hcm26-07/ktbs-3/kanji.md): 回 目 週 間 月 年 雨 降 帰 遠 旅 行
+- [Kiến thức bổ sung 3 — Ngữ pháp](/courses/jn5v-hcm26-07/ktbs-3/rikai.md): Khoảng thời gian に Số lần Vます; thời điểm và khoảng thời gian; …から、…; từ để hỏi + も + phủ định; …だけ; đếm số lần ～回; khoảng thời gian 週間・ヶ月・年; tổng kết
+
+## Ôn thi JLPT N5
+
+- [Fundamentals & Cores](/jlpt/n5/fundamentals-cores.md): nền tảng dùng xuyên suốt (chữ viết, chia từ loại, trợ từ, こ・そ・あ・ど, từ để hỏi, số và thời gian) và 16 mẫu câu cốt lõi Bài 3–10, KTBS 1–2, cần trước khi học Bài 11–18
+
+## A1 · Topic 2: Tôi
+
+Bài 3 「どうぞ　よろしく」 (Rất hân hạnh) và Bài 4 「かぞくは　３にんです」 (Gia đình tôi có 3 người): giới thiệu bản thân, gia đình.
+
+- [Topic 2 — toàn bộ trên một trang](/books/marugoto-a1/topic-02.html)
+- [Bài 3 — Từ vựng](/books/marugoto-a1/bai-03/tu-vung.md): 16 từ — nghề nghiệp, quốc gia, ngôn ngữ
+- [Bài 3 — Ngữ pháp](/books/marugoto-a1/bai-03/rikai.md): …は …です; …が できます; …も …
+- [Bài 4 — Từ vựng](/books/marugoto-a1/bai-04/tu-vung.md): 22 từ — thành viên gia đình (của mình / của người khác)
+- [Bài 4 — Ngữ pháp](/books/marugoto-a1/bai-04/rikai.md): …と…; …に すんで います; …の…
+- [Bài 4 — Từ vựng tổng hợp](/books/marugoto-a1/bai-04/tu-vung-tong-hop.md): 40 từ — gia đình, đếm người, tuổi, nơi sống
+
+## A1 · Topic 3: Đồ ăn
+
+Bài 5 「なにが　すきですか」 (Bạn thích ăn gì?) và Bài 6 「どこで　食べますか」 (Hôm nay ăn ở đâu?): đồ ăn, đồ uống, quán ăn.
+
+- [Topic 3 — toàn bộ trên một trang](/books/marugoto-a1/topic-03.html)
+- [Bài 5 — Từ vựng](/books/marugoto-a1/bai-05/tu-vung.md): 16 từ — món ăn, đồ uống
+- [Bài 5 — Kanji](/books/marugoto-a1/bai-05/kanji.md): 魚 肉 卵 水
+- [Bài 5 — Ngữ pháp](/books/marugoto-a1/bai-05/rikai.md): …が すきです; …を …ます; よく …ます
+- [Bài 5 — Từ vựng tổng hợp](/books/marugoto-a1/bai-05/tu-vung-tong-hop.md): 26 từ — đồ ăn, đồ uống
+- [Bài 6 — Từ vựng](/books/marugoto-a1/bai-06/tu-vung.md): 8 từ — tính từ về món ăn/quán (ngon, đắt, rẻ…), tiệm ~, ăn
+- [Bài 6 — Kanji](/books/marugoto-a1/bai-06/kanji.md): 食 飲
+- [Bài 6 — Ngữ pháp](/books/marugoto-a1/bai-06/rikai.md): すきな…は…です; …で…ます
+- [Bài 6 — Từ vựng tổng hợp](/books/marugoto-a1/bai-06/tu-vung-tong-hop.md): 40 từ — quán ăn, món ăn, nhận xét món ăn
+
+## A1 · Topic 4: Nhà cửa
+
+Bài 7 「へやが　３つ　あります」 (Nhà tôi có 3 phòng) và Bài 8 「いい　へやですね」 (Phòng đẹp thế!): nhà ở, phòng, đồ đạc.
+
+- [Topic 4 — toàn bộ trên một trang](/books/marugoto-a1/topic-04.html)
+- [Bài 7 — Từ vựng](/books/marugoto-a1/bai-07/tu-vung.md): 18 từ — nhà, phòng, đồ đạc, tính từ miêu tả nhà
+- [Bài 7 — Ngữ pháp](/books/marugoto-a1/bai-07/rikai.md): …に…が あります; …に…が います; …は…いです; …と すんで います
+- [Bài 7 — Từ vựng tổng hợp](/books/marugoto-a1/bai-07/tu-vung-tong-hop.md): 39 từ — nhà, phòng, đồ đạc
+- [Bài 8 — Từ vựng](/books/marugoto-a1/bai-08/tu-vung.md): 12 từ — đồ vật, các khu vực trong nhà
+- [Bài 8 — Kanji](/books/marugoto-a1/bai-08/kanji.md): 大 小 新 古
+- [Bài 8 — Ngữ pháp](/books/marugoto-a1/bai-08/rikai.md): …は…の…です
+- [Bài 8 — Từ vựng tổng hợp](/books/marugoto-a1/bai-08/tu-vung-tong-hop.md): 31 từ — đồ vật, khu vực trong nhà
+
+## A1 · Topic 5: Sinh hoạt
+
+Bài 9 「なんじに　おきますか」 (Bạn dậy lúc mấy giờ?) và Bài 10 「いつが　いいですか」 (Lúc nào thì được?): giờ giấc, hoạt động hằng ngày, lịch hẹn.
+
+- [Topic 5 — toàn bộ trên một trang](/books/marugoto-a1/topic-05.html)
+- [Bài 9 — Từ vựng](/books/marugoto-a1/bai-09/tu-vung.md): 13 từ — động từ sinh hoạt hằng ngày
+- [Bài 9 — Kanji](/books/marugoto-a1/bai-09/kanji.md): 時 分 半
+- [Bài 9 — Ngữ pháp](/books/marugoto-a1/bai-09/rikai.md): …じです; …じに …ます
+- [Bài 9 — Từ vựng tổng hợp](/books/marugoto-a1/bai-09/tu-vung-tong-hop.md): 36 từ — giờ giấc, hoạt động hằng ngày
+- [Bài 10 — Từ vựng](/books/marugoto-a1/bai-10/tu-vung.md): 29 từ — hoạt động, địa điểm, ngày/tuần/tháng/năm, thứ trong tuần
+- [Bài 10 — Kanji](/books/marugoto-a1/bai-10/kanji.md): 月 火 木 金 土 日
+- [Bài 10 — Ngữ pháp](/books/marugoto-a1/bai-10/rikai.md): …から …までです; …じかん …ます
+- [Bài 10 — Từ vựng tổng hợp](/books/marugoto-a1/bai-10/tu-vung-tong-hop.md): 42 từ — ngày tháng, thứ, lịch hẹn
+
+## A1 · Topic 6: Ngày nghỉ (1)
+
+Bài 11 「しゅみは　なんですか」 (Sở thích của bạn là gì?) và Bài 12 「いっしょに　いきませんか」 (Cùng đi với tớ không?): sở thích, rủ đi chơi.
+
+- [Topic 6 — toàn bộ trên một trang](/books/marugoto-a1/topic-06.html)
+- [Bài 11 — Ngữ pháp](/books/marugoto-a1/bai-11/rikai.md): (theo Marugoto) N が すきです／だいすきです, どんな N; N が できます; Nơi chốn で V ます; よく／ときどき／あまり／ぜんぜん
+- [Bài 11 — Từ vựng tổng hợp](/books/marugoto-a1/bai-11/tu-vung-tong-hop.md): 59 từ — sở thích, thể thao, phim, âm nhạc, thể loại
+- [Bài 12 — Ngữ pháp](/books/marugoto-a1/bai-12/rikai.md): (theo Marugoto) Thời gian に V ます; Thời gian に N が あります; Nơi chốn で N が あります; V（bỏ ます）に いきます; V ませんか／V ましょう
+- [Bài 12 — Từ vựng tổng hợp](/books/marugoto-a1/bai-12/tu-vung-tong-hop.md): 45 từ — sự kiện, lễ hội, ngày tháng
+
+## A1 · Topic 7: Phố phường
+
+Bài 13 「どうやって　いきますか」 (Đi bằng cách nào?) và Bài 14 「ゆうめいな　おてらです」 (Đây là một ngôi chùa nổi tiếng): giao thông, địa điểm, chỉ đường.
+
+- [Topic 7 — toàn bộ trên một trang](/books/marugoto-a1/topic-07.html)
+- [Bài 13 — Ngữ pháp](/books/marugoto-a1/bai-13/rikai.md): (theo Marugoto) A から B まで phương tiện で いきます, どうやって, あるいて; N に のります／N を おります; Nơi chốn は phương tiện が いいです; ～ですから
+- [Bài 13 — Từ vựng tổng hợp](/books/marugoto-a1/bai-13/tu-vung-tong-hop.md): 40 từ — phương tiện giao thông, địa điểm trong thành phố
+- [Bài 14 — Ngữ pháp](/books/marugoto-a1/bai-14/rikai.md): (theo Marugoto) Tính từ い／な ＋ N; Nơi chốn に N が あります; N の まえ／うしろ／なか／となり／ちかく; N1 は N2 の vị trí に あります／います
+- [Bài 14 — Từ vựng tổng hợp](/books/marugoto-a1/bai-14/tu-vung-tong-hop.md): 35 từ — địa điểm, chỉ đường, vị trí, giờ mở cửa
+
+## A1 · Topic 8: Mua sắm
+
+Bài 15 「かわいい」 (Đáng yêu quá!) và Bài 16 「これ、ください」 (Cho tôi mua cái này): quà tặng, mong muốn, cho và nhận, đếm đồ vật, quần áo, giá cả.
+
+- [Topic 8 — toàn bộ trên một trang](/books/marugoto-a1/topic-08.html)
+- [Bài 15 — Từ vựng](/books/marugoto-a1/bai-15/tu-vung.md): 17 từ — quà tặng, đồ vật, tính từ (đáng yêu, ngầu, sành điệu…), あげます／もらいます／くれます
+- [Bài 15 — Kanji](/books/marugoto-a1/bai-15/kanji.md): 欲 時計 本 花 服 母 妹 誕生日 去年 新 何 誰 枚 冊 個 人
+- [Bài 15 — Ngữ pháp](/books/marugoto-a1/bai-15/rikai.md): N が ほしいです; あげます; もらいます; くれます; bổ nghĩa cho danh từ; trợ số từ まい・ほん・こ・さつ・にん; review checklist
+- [Bài 15 — Từ vựng tổng hợp](/books/marugoto-a1/bai-15/tu-vung-tong-hop.md): 49 từ — đồ vật, quà tặng, quà lưu niệm
+- [Bài 16 — Từ vựng](/books/marugoto-a1/bai-16/tu-vung.md): 20 từ — bạn trai/bạn gái, đội/đeo/quàng/thắt phụ kiện, cởi, tháo, cầm, どちら／どっち, mua sắm, bách hóa, đồ uống, cuối tuần, màu xám
+- [Bài 16 — Kanji](/books/marugoto-a1/bai-16/kanji.md): 買 百 千 万 円
+- [Bài 16 — Ngữ pháp](/books/marugoto-a1/bai-16/rikai.md): Vました／Vませんでした (quá khứ lịch sự); なんでも và なにも; N1（を）số lượng と N2（を）số lượng ください; N は いくらですか; ほかの N; ～すぎます; きます／はきます và màu sắc; hội thoại mẫu, tổng kết
+- [Bài 16 — Từ vựng tổng hợp](/books/marugoto-a1/bai-16/tu-vung-tong-hop.md): 46 từ — quần áo, kích cỡ, màu sắc, giá tiền
+
+## A1 · Topic 9: Ngày nghỉ (2)
+
+Bài 17 「たのしかったです」 (Chuyến đi rất vui) và Bài 18 「つぎは　きょうとに　いきたいです」 (Lần tới tôi muốn đi Kyoto): kỳ nghỉ, cảm nhận, du lịch.
+
+- [Topic 9 — toàn bộ trên một trang](/books/marugoto-a1/topic-09.html)
+- [Bài 17 — Từ vựng](/books/marugoto-a1/bai-17/tu-vung.md): 6 từ — thua, rảnh, hươu, đi dạo, Nara, pháo hoa
+- [Bài 17 — Ngữ pháp](/books/marugoto-a1/bai-17/rikai.md): quá khứ của tính từ い／な và danh từ; いいです → よかったです; N は どうでしたか (とても／あまり); どこにも／なにも ＋ phủ định; A は B に かちます／まけます, また; hội thoại mẫu, bài tập
+- [Bài 17 — Từ vựng tổng hợp](/books/marugoto-a1/bai-17/tu-vung-tong-hop.md): 25 từ — hoạt động cuối tuần, cảm nhận
+- [Bài 18 — Từ vựng](/books/marugoto-a1/bai-18/tu-vung.md): 20 từ — tháp Tokyo, an toàn, hiền/nghiêm, そして, 一日中, địa danh Tokyo, nóng/lạnh/mát, đáng sợ, Tết, đi lễ đầu năm, đặt trước
+- [Bài 18 — Kanji](/books/marugoto-a1/bai-18/kanji.md): 東京 京都 日本 来 見 乗 会 聞 書 写真 撮 電車 新幹線 空港 寺 山 船 休 夏 楽 大変 次 昨日 長 短 難 易 優 厳 有名 安全 荷物 土産 方 読 使 着 履 持 寒 冷 涼 旧 暦 初 詣 予 約 泊
+- [Bài 18 — Ngữ pháp](/books/marugoto-a1/bai-18/rikai.md): V（bỏ ます）たいです (4 dạng); N に V（bỏ ます）に いきます (đi để làm gì); それから／そして／でも; N は どうでしたか; hội thoại mẫu, checklist, tổng kết trợ từ; V（bỏ ます）かた (cách làm); động từ mặc, đeo, mang; tổng kết ôn tập 16/12
+- [Bài 18 — Từ vựng tổng hợp](/books/marugoto-a1/bai-18/tu-vung-tong-hop.md): 31 từ — du lịch, kế hoạch, hành lý, tính từ
+
+## A2-1 · Topic 1: Tôi và Gia đình
+
+Bài 1 「東京に すんでいます」 (Đang sống tại Tokyo) và Bài 2 「しゅみは クラシックを 聞くことです」 (Sở thích của tôi là nghe nhạc cổ điển).
+
+- [Topic 1 — toàn bộ trên một trang](/books/marugoto-a2-1/topic-01.html)
+- [Bài 1 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-01/tu-vung-tong-hop.md): 23 từ — họ hàng, gia đình, công việc, kết hôn
+- [Bài 2 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-02/tu-vung-tong-hop.md): 29 từ — sở thích, giới thiệu bản thân
+
+## A2-1 · Topic 2: Các mùa và thời tiết
+
+Bài 3 「日本はいま、はるです」 (Nhật Bản đang là mùa xuân) và Bài 4 「いい　てんきですね」 (Thời tiết đẹp quá nhỉ).
+
+- [Topic 2 — toàn bộ trên một trang](/books/marugoto-a2-1/topic-02.html)
+- [Bài 3 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-03/tu-vung-tong-hop.md): 44 từ — mùa, thời tiết, nhiệt độ, sự kiện theo mùa
+- [Bài 4 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-04/tu-vung-tong-hop.md): 25 từ — thời tiết, bầu trời, dự báo thời tiết
+
+## A2-1 · Topic 3: Thành phố của tôi
+
+Bài 5 「この　こうえんは　ひろくて、きれいです」 (Công viên này rộng và đẹp) và Bài 6 「まっすぐ　行ってください」 (Hãy đi thẳng).
+
+- [Topic 3 — toàn bộ trên một trang](/books/marugoto-a2-1/topic-03.html)
+- [Bài 5 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-05/tu-vung-tong-hop.md): 31 từ — địa điểm, miêu tả nơi chốn, gợi ý
+- [Bài 6 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-06/tu-vung-tong-hop.md): 29 từ — tòa nhà, đường phố, chỉ đường
+
+## A2-1 · Topic 4: Đi ra ngoài
+
+Bài 7 「10時でもいいですか」 (10 giờ có được không?) và Bài 8 「もうやけいを見に行きましたか」 (Bạn đã đi ngắm cảnh đêm bao giờ chưa?).
+
+- [Topic 4 — toàn bộ trên một trang](/books/marugoto-a2-1/topic-04.html)
+- [Bài 7 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-07/tu-vung-tong-hop.md): 20 từ — hẹn gặp, đến muộn, sự cố, liên lạc
+- [Bài 8 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-08/tu-vung-tong-hop.md): 29 từ — tham quan, địa điểm du lịch, kinh nghiệm, dự định
+
+## A2-1 · Topic 5: Ngôn ngữ và văn hóa nước ngoài
+
+Bài 9 「日本語は　はつおんが　かんたんです」 (Phát âm tiếng Nhật thật dễ) và Bài 10 「いつか　日本に　行きたいです」 (Tôi muốn đến Nhật vào một ngày nào đó).
+
+- [Topic 5 — toàn bộ trên một trang](/books/marugoto-a2-1/topic-05.html)
+- [Bài 9 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-09/tu-vung-tong-hop.md): 37 từ — trường học, học ngoại ngữ
+- [Bài 10 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-10/tu-vung-tong-hop.md): 26 từ — du học, công tác, dịch thuật, tương lai, tần suất

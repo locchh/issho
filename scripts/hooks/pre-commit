@@ -1,0 +1,6 @@
+#!/bin/sh
+# Rebuild the site before every commit and add the generated files to it.
+# The commit is blocked if the build reports an error.
+# Enable once per clone:  git config core.hooksPath scripts/hooks
+python3 scripts/build.py || { echo "pre-commit: build failed, commit blocked"; exit 1; }
+git add -A -- src/llms.txt ':(glob)src/**/*.html'

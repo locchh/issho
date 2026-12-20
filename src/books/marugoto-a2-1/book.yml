@@ -1,0 +1,73 @@
+# Marugoto Elementary 1 (A2-1). Same format as books/marugoto-a1/book.yml.
+# Lesson numbers restart at 1 in this book: books/marugoto-a2-1/bai-04/ is not books/marugoto-a1/bai-04/.
+# Course JN5V_HCM26_07 covers topics 1–5 only; later topics go here when a course reaches them.
+id: marugoto-a2-1
+title: Marugoto Elementary 1 (A2-1)
+short: A2-1
+cefr: A2
+topics:
+  - num: 1
+    title: Tôi và Gia đình
+    lessons:
+      - num: 1
+        ja: "東京に すんでいます"
+        vi: Đang sống tại Tokyo
+        desc:
+          tu-vung-tong-hop: "23 từ — họ hàng, gia đình, công việc, kết hôn"
+      - num: 2
+        ja: "しゅみは クラシックを 聞くことです"
+        vi: Sở thích của tôi là nghe nhạc cổ điển
+        desc:
+          tu-vung-tong-hop: "29 từ — sở thích, giới thiệu bản thân"
+  - num: 2
+    title: Các mùa và thời tiết
+    lessons:
+      - num: 3
+        ja: "日本はいま、はるです"
+        vi: Nhật Bản đang là mùa xuân
+        desc:
+          tu-vung-tong-hop: "44 từ — mùa, thời tiết, nhiệt độ, sự kiện theo mùa"
+      - num: 4
+        ja: "いい　てんきですね"
+        vi: Thời tiết đẹp quá nhỉ
+        desc:
+          tu-vung-tong-hop: "25 từ — thời tiết, bầu trời, dự báo thời tiết"
+  - num: 3
+    title: Thành phố của tôi
+    lessons:
+      - num: 5
+        ja: "この　こうえんは　ひろくて、きれいです"
+        vi: Công viên này rộng và đẹp
+        desc:
+          tu-vung-tong-hop: "31 từ — địa điểm, miêu tả nơi chốn, gợi ý"
+      - num: 6
+        ja: "まっすぐ　行ってください"
+        vi: Hãy đi thẳng
+        desc:
+          tu-vung-tong-hop: "29 từ — tòa nhà, đường phố, chỉ đường"
+  - num: 4
+    title: Đi ra ngoài
+    lessons:
+      - num: 7
+        ja: "10時でもいいですか"
+        vi: 10 giờ có được không?
+        desc:
+          tu-vung-tong-hop: "20 từ — hẹn gặp, đến muộn, sự cố, liên lạc"
+      - num: 8
+        ja: "もうやけいを見に行きましたか"
+        vi: Bạn đã đi ngắm cảnh đêm bao giờ chưa?
+        desc:
+          tu-vung-tong-hop: "29 từ — tham quan, địa điểm du lịch, kinh nghiệm, dự định"
+  - num: 5
+    title: Ngôn ngữ và văn hóa nước ngoài
+    lessons:
+      - num: 9
+        ja: "日本語は　はつおんが　かんたんです"
+        vi: Phát âm tiếng Nhật thật dễ
+        desc:
+          tu-vung-tong-hop: "37 từ — trường học, học ngoại ngữ"
+      - num: 10
+        ja: "いつか　日本に　行きたいです"
+        vi: Tôi muốn đến Nhật vào một ngày nào đó
+        desc:
+          tu-vung-tong-hop: "26 từ — du học, công tác, dịch thuật, tương lai, tần suất"

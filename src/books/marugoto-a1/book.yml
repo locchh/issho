@@ -1,0 +1,163 @@
+# Marugoto Starter (A1). Source of truth for this book's topics and lessons.
+# Lesson notes live in bai-NN/ (NN = lesson number, 2 digits).
+# desc: one line per note file, shown in llms.txt and the hub pages.
+#   Keep "<N> từ" in tu-vung / tu-vung-tong-hop descriptions equal to the table rows (build.py checks it).
+#   A file with no desc gets an automatic one (word count, kanji list or grammar headings).
+id: marugoto-a1
+title: Marugoto Starter (A1)
+short: A1
+cefr: A1
+topics:
+  - num: 1
+    title: Tiếng Nhật
+    theme: Konnichiwa, Hiragana, Katakana
+    lessons:
+      - num: 1
+      - num: 2
+  - num: 2
+    title: Tôi
+    theme: giới thiệu bản thân, gia đình
+    lessons:
+      - num: 3
+        ja: "どうぞ　よろしく"
+        vi: Rất hân hạnh
+        desc:
+          tu-vung: "16 từ — nghề nghiệp, quốc gia, ngôn ngữ"
+          rikai: "…は …です; …が できます; …も …"
+      - num: 4
+        ja: "かぞくは　３にんです"
+        vi: Gia đình tôi có 3 người
+        desc:
+          tu-vung: "22 từ — thành viên gia đình (của mình / của người khác)"
+          rikai: "…と…; …に すんで います; …の…"
+          tu-vung-tong-hop: "40 từ — gia đình, đếm người, tuổi, nơi sống"
+  - num: 3
+    title: Đồ ăn
+    theme: đồ ăn, đồ uống, quán ăn
+    lessons:
+      - num: 5
+        ja: "なにが　すきですか"
+        vi: Bạn thích ăn gì?
+        desc:
+          tu-vung: "16 từ — món ăn, đồ uống"
+          kanji: "魚 肉 卵 水"
+          rikai: "…が すきです; …を …ます; よく …ます"
+          tu-vung-tong-hop: "26 từ — đồ ăn, đồ uống"
+      - num: 6
+        ja: "どこで　食べますか"
+        vi: Hôm nay ăn ở đâu?
+        desc:
+          tu-vung: "8 từ — tính từ về món ăn/quán (ngon, đắt, rẻ…), tiệm ~, ăn"
+          kanji: "食 飲"
+          rikai: "すきな…は…です; …で…ます"
+          tu-vung-tong-hop: "40 từ — quán ăn, món ăn, nhận xét món ăn"
+  - num: 4
+    title: Nhà cửa
+    theme: nhà ở, phòng, đồ đạc
+    lessons:
+      - num: 7
+        ja: "へやが　３つ　あります"
+        vi: Nhà tôi có 3 phòng
+        desc:
+          tu-vung: "18 từ — nhà, phòng, đồ đạc, tính từ miêu tả nhà"
+          rikai: "…に…が あります; …に…が います; …は…いです; …と すんで います"
+          tu-vung-tong-hop: "39 từ — nhà, phòng, đồ đạc"
+      - num: 8
+        ja: "いい　へやですね"
+        vi: Phòng đẹp thế!
+        desc:
+          tu-vung: "12 từ — đồ vật, các khu vực trong nhà"
+          kanji: "大 小 新 古"
+          rikai: "…は…の…です"
+          tu-vung-tong-hop: "31 từ — đồ vật, khu vực trong nhà"
+  - num: 5
+    title: Sinh hoạt
+    theme: giờ giấc, hoạt động hằng ngày, lịch hẹn
+    lessons:
+      - num: 9
+        ja: "なんじに　おきますか"
+        vi: Bạn dậy lúc mấy giờ?
+        desc:
+          tu-vung: "13 từ — động từ sinh hoạt hằng ngày"
+          kanji: "時 分 半"
+          rikai: "…じです; …じに …ます"
+          tu-vung-tong-hop: "36 từ — giờ giấc, hoạt động hằng ngày"
+      - num: 10
+        ja: "いつが　いいですか"
+        vi: Lúc nào thì được?
+        desc:
+          tu-vung: "29 từ — hoạt động, địa điểm, ngày/tuần/tháng/năm, thứ trong tuần"
+          kanji: "月 火 木 金 土 日"
+          rikai: "…から …までです; …じかん …ます"
+          tu-vung-tong-hop: "42 từ — ngày tháng, thứ, lịch hẹn"
+  - num: 6
+    title: Ngày nghỉ (1)
+    theme: sở thích, rủ đi chơi
+    lessons:
+      - num: 11
+        ja: "しゅみは　なんですか"
+        vi: Sở thích của bạn là gì?
+        desc:
+          rikai: "(theo Marugoto) N が すきです／だいすきです, どんな N; N が できます; Nơi chốn で V ます; よく／ときどき／あまり／ぜんぜん"
+          tu-vung-tong-hop: "59 từ — sở thích, thể thao, phim, âm nhạc, thể loại"
+      - num: 12
+        ja: "いっしょに　いきませんか"
+        vi: Cùng đi với tớ không?
+        desc:
+          rikai: "(theo Marugoto) Thời gian に V ます; Thời gian に N が あります; Nơi chốn で N が あります; V（bỏ ます）に いきます; V ませんか／V ましょう"
+          tu-vung-tong-hop: "45 từ — sự kiện, lễ hội, ngày tháng"
+  - num: 7
+    title: Phố phường
+    theme: giao thông, địa điểm, chỉ đường
+    lessons:
+      - num: 13
+        ja: "どうやって　いきますか"
+        vi: Đi bằng cách nào?
+        desc:
+          rikai: "(theo Marugoto) A から B まで phương tiện で いきます, どうやって, あるいて; N に のります／N を おります; Nơi chốn は phương tiện が いいです; ～ですから"
+          tu-vung-tong-hop: "40 từ — phương tiện giao thông, địa điểm trong thành phố"
+      - num: 14
+        ja: "ゆうめいな　おてらです"
+        vi: Đây là một ngôi chùa nổi tiếng
+        desc:
+          rikai: "(theo Marugoto) Tính từ い／な ＋ N; Nơi chốn に N が あります; N の まえ／うしろ／なか／となり／ちかく; N1 は N2 の vị trí に あります／います"
+          tu-vung-tong-hop: "35 từ — địa điểm, chỉ đường, vị trí, giờ mở cửa"
+  - num: 8
+    title: Mua sắm
+    theme: quà tặng, mong muốn, cho và nhận, đếm đồ vật, quần áo, giá cả
+    lessons:
+      - num: 15
+        ja: "かわいい"
+        vi: Đáng yêu quá!
+        desc:
+          tu-vung: "17 từ — quà tặng, đồ vật, tính từ (đáng yêu, ngầu, sành điệu…), あげます／もらいます／くれます"
+          kanji: "欲 時計 本 花 服 母 妹 誕生日 去年 新 何 誰 枚 冊 個 人"
+          rikai: "N が ほしいです; あげます; もらいます; くれます; bổ nghĩa cho danh từ; trợ số từ まい・ほん・こ・さつ・にん; review checklist"
+          tu-vung-tong-hop: "49 từ — đồ vật, quà tặng, quà lưu niệm"
+      - num: 16
+        ja: "これ、ください"
+        vi: Cho tôi mua cái này
+        desc:
+          tu-vung: "20 từ — bạn trai/bạn gái, đội/đeo/quàng/thắt phụ kiện, cởi, tháo, cầm, どちら／どっち, mua sắm, bách hóa, đồ uống, cuối tuần, màu xám"
+          kanji: "買 百 千 万 円"
+          rikai: "Vました／Vませんでした (quá khứ lịch sự); なんでも và なにも; N1（を）số lượng と N2（を）số lượng ください; N は いくらですか; ほかの N; ～すぎます; きます／はきます và màu sắc; hội thoại mẫu, tổng kết"
+          tu-vung-tong-hop: "46 từ — quần áo, kích cỡ, màu sắc, giá tiền"
+  - num: 9
+    title: Ngày nghỉ (2)
+    theme: kỳ nghỉ, cảm nhận, du lịch
+    lessons:
+      - num: 17
+        ja: "たのしかったです"
+        vi: Chuyến đi rất vui
+        desc:
+          tu-vung: "6 từ — thua, rảnh, hươu, đi dạo, Nara, pháo hoa"
+          rikai: "quá khứ của tính từ い／な và danh từ; いいです → よかったです; N は どうでしたか (とても／あまり); どこにも／なにも ＋ phủ định; A は B に かちます／まけます, また; hội thoại mẫu, bài tập"
+          tu-vung-tong-hop: "25 từ — hoạt động cuối tuần, cảm nhận"
+      - num: 18
+        ja: "つぎは　きょうとに　いきたいです"
+        vi: Lần tới tôi muốn đi Kyoto
+        desc:
+          tu-vung: "20 từ — tháp Tokyo, an toàn, hiền/nghiêm, そして, 一日中, địa danh Tokyo, nóng/lạnh/mát, đáng sợ, Tết, đi lễ đầu năm, đặt trước"
+          kanji: "東京 京都 日本 来 見 乗 会 聞 書 写真 撮 電車 新幹線 空港 寺 山 船 休 夏 楽 大変 次 昨日 長 短 難 易 優 厳 有名 安全 荷物 土産 方 読 使 着 履 持 寒 冷 涼 旧 暦 初 詣 予 約 泊"
+          rikai: "V（bỏ ます）たいです (4 dạng); N に V（bỏ ます）に いきます (đi để làm gì); それから／そして／でも; N は どうでしたか; hội thoại mẫu, checklist, tổng kết trợ từ; V（bỏ ます）かた (cách làm); động từ mặc, đeo, mang; tổng kết ôn tập 16/12"
+          tu-vung-tong-hop: "31 từ — du lịch, kế hoạch, hành lý, tính từ"

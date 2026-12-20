@@ -1,0 +1,28 @@
+# Site-wide text for the generated llms.txt and index.html (scripts/build.py). Not served.
+title: 一緒 Issho — học tiếng Nhật cùng AI
+summary: >-
+  Ghi chú học tiếng Nhật viết bằng tiếng Việt, theo giáo trình Marugoto (A1, A2-1) và các khóa học đã tham gia
+  (hiện tại: khóa Japanese N5 (JF A2-1.1)). Ghi chú xếp theo giáo trình → topic → bài; mỗi khóa học có lịch học,
+  bài test và các buổi Kiến thức bổ sung riêng. Tất cả ghi chú là file Markdown dạng văn bản thuần.
+# Markdown placed in llms.txt after the summary. Keep the "Cách đọc tài liệu này (dành cho AI)" block.
+llms_intro: |-
+  Cách tổ chức:
+
+  - `books/<giáo trình>/bai-NN/` là một bài của giáo trình (`books/marugoto-a1/` là Marugoto A1, Bài 1–18; `books/marugoto-a2-1/` là Marugoto A2-1, Bài 1–10). Số bài bắt đầu lại từ 1 ở mỗi giáo trình, nên `books/marugoto-a2-1/bai-04/` khác với `books/marugoto-a1/bai-04/`. Các file có thể có:
+    - `tu-vung.md`: từ vựng chi tiết, cột Từ vựng, Trọng âm, Phiên âm Romaji, Ý nghĩa, Loại từ. Cột Trọng âm: ￢ là chỗ cao độ hạ xuống; ￣ là giữ cao độ ngang (không hạ).
+    - `kanji.md`: cột Kanji, Âm Hán Việt, Onyomi, Kunyomi, Ý nghĩa, Ví dụ.
+    - `rikai.md`: ngữ pháp kèm mẫu câu.
+    - `tu-vung-tong-hop.md`: danh sách từ vựng tổng hợp của bài (chỉ có Từ vựng và Ý nghĩa; từ in **đậm** là từ quan trọng).
+  - `books/<giáo trình>/topic-NN.html`: toàn bộ ghi chú của một topic trên một trang.
+  - `courses/<khóa học>/`: trang khóa học (lịch học từng buổi, bài test), syllabus, và `ktbs-N/` là buổi Kiến thức bổ sung (N) của khóa đó (cùng loại file như một bài).
+  - `jlpt/<cấp độ>/`: tài liệu ôn tập tổng hợp theo cấp độ JLPT.
+
+  Cách đọc tài liệu này (dành cho AI):
+
+  1. Mọi link bên dưới bắt đầu bằng `/` (không có tên miền). Ghép link với địa chỉ của trang web nơi bạn mở file này (ví dụ link `/books/marugoto-a1/bai-15/rikai.md` trên trang `https://<tên miền>/llms.txt` là `https://<tên miền>/books/marugoto-a1/bai-15/rikai.md`).
+  2. Tìm theo bài: link của bài có dạng cố định `/books/<giáo trình>/bai-NN/<file>.md` (NN có 2 chữ số), hoặc tìm mục `## <Giáo trình> · Topic …` chứa bài đó.
+     Tìm theo ngày: mở trang khóa học (mục `## Khóa học: …`); bảng lịch học ghi mỗi buổi học bài nào, kèm link.
+     Ôn thi: mỗi bài test có một trang liệt kê các bài đã học trước bài test đó.
+  3. Mỗi bài theo thứ tự: Từ vựng → Kanji → Ngữ pháp → Từ vựng tổng hợp.
+  4. Nếu không mở được một link `.md`, mở trang "Toàn bộ … trên một trang" của topic hoặc buổi Kiến thức bổ sung đó. Mỗi phần có dòng `Nguồn: <URL>`; tìm đúng URL đó trong trang để đọc phần tương ứng.
+  5. Khi học cùng người dùng: chỉ dùng nội dung trong các file này (không tự bịa từ vựng hay ngữ pháp), và trả lời bằng tiếng Việt.

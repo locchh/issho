@@ -1,0 +1,8 @@
+# Cross-book review material, grouped by JLPT level. Files live in <level id>/.
+levels:
+  - id: n5
+    title: JLPT N5
+    docs:
+      - file: fundamentals-cores.md
+        title: Fundamentals & Cores
+        desc: "nền tảng dùng xuyên suốt (chữ viết, chia từ loại, trợ từ, こ・そ・あ・ど, từ để hỏi, số và thời gian) và 16 mẫu câu cốt lõi Bài 3–10, KTBS 1–2, cần trước khi học Bài 11–18"

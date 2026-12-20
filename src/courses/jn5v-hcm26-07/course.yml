@@ -1,0 +1,101 @@
+# Course JN5V_HCM26_07. Source of truth for its schedule, tests and Kiến thức bổ sung (KTBS) notes.
+# KTBS notes live in ktbs-N/ (same allowed file names as a lesson folder).
+# sessions[].refs: what the session studied. "<book id>/bai-NN" links into books/, "ktbs-N" into this folder.
+# tests[]: one generated page each; its scope = refs of the sessions after the previous test, up to this one.
+id: jn5v-hcm26-07
+title: Japanese N5 (JF A2-1.1) — lớp JN5V_HCM26_07
+short: JN5V_HCM26_07
+level: N5
+status: active        # active | done
+period: 21/09/2026 – 22/02/2027
+books: [marugoto-a1, marugoto-a2-1]
+links:
+  - title: Padlet của lớp
+    url: https://padlet.com/subaruu3308/n5-virtual-jn5v_hcm26_07-onl-s023uo219izkqdarem75
+docs:
+  - file: syllabus.md
+    title: Syllabus
+    desc: "thông tin khóa học, mục tiêu, nội dung, phân bổ thời lượng, cách đánh giá, giáo trình và link tham khảo"
+supplements:
+  - num: 1
+    desc:
+      rikai: "これ／それ／あれは Nです; この／その／あの + N; N の N です; Vます"
+  - num: 2
+    desc:
+      rikai: "N で Vます; cách đếm (かぞえかた); …は いくら ですか; …かかります"
+  - num: 3
+    desc:
+      tu-vung: "19 từ — số lần, khoảng thời gian, du lịch, về quê, どうして, だけ, ぜんぜん"
+      kanji: "回 目 週 間 月 年 雨 降 帰 遠 旅 行"
+      rikai: "Khoảng thời gian に Số lần Vます; thời điểm và khoảng thời gian; …から、…; từ để hỏi + も + phủ định; …だけ; đếm số lần ～回; khoảng thời gian 週間・ヶ月・年; tổng kết"
+  - num: 4
+  - num: 5
+  - num: 6
+tests:
+  - {id: test-giua-khoa-1, session: 24, title: Test giữa khóa 1}
+  - {id: test-giua-khoa-2, session: 42, title: Test giữa khóa 2}
+  - {id: test-cuoi-khoa, session: 63, title: Test cuối khóa}
+sessions:
+  - {num: 1, date: "21/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Konnichiha (Katsudoo) + Hiragana 1 Rikai", type: "Concept/Lecture", refs: []}
+  - {num: 2, date: "23/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Hiragana 2 Rikai", type: "Concept/Lecture", refs: []}
+  - {num: 3, date: "25/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Hiragana 3 Katsudoo", type: "Concept/Lecture", refs: []}
+  - {num: 4, date: "28/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Katakana 1 Rikai", type: "Concept/Lecture", refs: []}
+  - {num: 5, date: "30/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Katakana 2 Rikai", type: "Concept/Lecture", refs: []}
+  - {num: 6, date: "02/10/2026", book: A1, topic: "1 Tiếng Nhật", content: "ÔN TẬP TỔNG HỢP", type: "Guides/Review", refs: []}
+  - {num: 7, date: "05/10/2026", book: A1, topic: "2 Tôi", content: "Bài 3 Katsudoo + Bài 3 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-03]}
+  - {num: 8, date: "07/10/2026", book: A1, topic: "2 Tôi", content: "Bài 3 Rikai + Bài 4 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a1/bai-03, marugoto-a1/bai-04]}
+  - {num: 9, date: "09/10/2026", book: A1, topic: "2 Tôi", content: "Bài 4 Katsudoo + Bài 4 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-04]}
+  - {num: 10, date: "12/10/2026", book: A1, topic: "3 Đồ ăn", content: "Bài 5 Katsudoo + Bài 5 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-05]}
+  - {num: 11, date: "14/10/2026", book: A1, topic: "3 Đồ ăn", content: "Bài 5 Rikai + Bài 6 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a1/bai-05, marugoto-a1/bai-06]}
+  - {num: 12, date: "16/10/2026", book: A1, topic: "3 Đồ ăn", content: "Bài 6 Katsudoo + Bài 6 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-06]}
+  - {num: 13, date: "19/10/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TỔNG HỢP + KIẾN THỨC BỔ SUNG (1)", type: "Guides/Review", refs: [ktbs-1]}
+  - {num: 14, date: "21/10/2026", book: A1, topic: "Ôn tập", content: "KIẾN THỨC BỔ SUNG (1) + Bài 7 Katsudoo", type: "Guides/Review, Concept/Lecture", refs: [marugoto-a1/bai-07, ktbs-1]}
+  - {num: 15, date: "23/10/2026", book: A1, topic: "4 Nhà cửa", content: "Bài 7 Katsudoo + Bài 7 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-07]}
+  - {num: 16, date: "26/10/2026", book: A1, topic: "4 Nhà cửa", content: "Bài 8 Katsudoo + Bài 8 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-08]}
+  - {num: 17, date: "28/10/2026", book: A1, topic: "4 Nhà cửa", content: "Bài 8 Rikai + Bài 9 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a1/bai-08, marugoto-a1/bai-09]}
+  - {num: 18, date: "30/10/2026", book: A1, topic: "5 Sinh hoạt", content: "Bài 9 Katsudoo + Bài 9 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-09]}
+  - {num: 19, date: "02/11/2026", book: A1, topic: "5 Sinh hoạt", content: "Bài 10 Katsudoo + Bài 10 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-10]}
+  - {num: 20, date: "04/11/2026", book: A1, topic: "5 Sinh hoạt", content: "Bài 10 Rikai + ÔN TẬP TỔNG HỢP", type: "Concept/Lecture, Guides/Review", refs: [marugoto-a1/bai-10]}
+  - {num: 21, date: "06/11/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TỔNG HỢP + KIẾN THỨC BỔ SUNG (2)", type: "Guides/Review, Concept/Lecture", refs: [ktbs-2]}
+  - {num: 22, date: "09/11/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TRƯỚC TEST", type: "Guides/Review", refs: []}
+  - {num: 23, date: "11/11/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TRƯỚC TEST", type: "Guides/Review", refs: []}
+  - {num: 24, date: "13/11/2026", book: A1, topic: "Test", content: "TEST GIỮA KHÓA 1", type: "Exam", refs: []}
+  - {num: 25, date: "16/11/2026", book: A1, topic: "6 Ngày nghỉ (1)", content: "Bài 11 Katsudoo + Bài 11 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-11]}
+  - {num: 26, date: "18/11/2026", book: A1, topic: "6 Ngày nghỉ (1)", content: "Bài 11 Rikai + Bài 12 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a1/bai-11, marugoto-a1/bai-12]}
+  - {num: 27, date: "20/11/2026", book: A1, topic: "6 Ngày nghỉ (1)", content: "Bài 12 Katsudoo + Bài 12 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-12]}
+  - {num: 28, date: "23/11/2026", book: A1, topic: "7 Phố phường", content: "Bài 13 Katsudoo + Bài 13 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-13]}
+  - {num: 29, date: "25/11/2026", book: A1, topic: "7 Phố phường", content: "Bài 13 Rikai + Bài 14 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a1/bai-13, marugoto-a1/bai-14]}
+  - {num: 30, date: "27/11/2026", book: A1, topic: "7 Phố phường", content: "Bài 14 Katsudoo + Bài 14 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-14]}
+  - {num: 31, date: "30/11/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TỔNG HỢP + KIẾN THỨC BỔ SUNG (3)", type: "Guides/Review, Concept/Lecture", refs: [ktbs-3]}
+  - {num: 32, date: "02/12/2026", book: A1, topic: "Ôn tập", content: "KIẾN THỨC BỔ SUNG (3) + Bài 15 Katsudoo", type: "Guides/Review, Concept/Lecture", refs: [marugoto-a1/bai-15, ktbs-3]}
+  - {num: 33, date: "04/12/2026", book: A1, topic: "8 Mua sắm", content: "Bài 15 Katsudoo + Bài 15 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-15]}
+  - {num: 34, date: "07/12/2026", book: A1, topic: "8 Mua sắm", content: "Bài 16 Katsudoo + Bài 16 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-16]}
+  - {num: 35, date: "09/12/2026", book: A1, topic: "8 Mua sắm", content: "Bài 16 Rikai + Bài 17 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a1/bai-16, marugoto-a1/bai-17]}
+  - {num: 36, date: "11/12/2026", book: A1, topic: "9 Ngày nghỉ (2)", content: "Bài 17 Katsudoo + Bài 17 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-17]}
+  - {num: 37, date: "14/12/2026", book: A1, topic: "9 Ngày nghỉ (2)", content: "Bài 18 Katsudoo + Bài 18 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-18]}
+  - {num: 38, date: "16/12/2026", book: A1, topic: "9 Ngày nghỉ (2)", content: "Bài 18 Rikai + ÔN TỔNG HỢP", type: "Concept/Lecture, Guides/Review", refs: [marugoto-a1/bai-18]}
+  - {num: 39, date: "18/12/2026", book: A1, topic: "Ôn tập", content: "ÔN TỔNG HỢP + KIẾN THỨC BỔ SUNG (4)", type: "Guides/Review", refs: [ktbs-4]}
+  - {num: 40, date: "21/12/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TRƯỚC TEST", type: "Guides/Review", refs: []}
+  - {num: 41, date: "23/12/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TRƯỚC TEST", type: "Guides/Review", refs: []}
+  - {num: 42, date: "25/12/2026", book: A1, topic: "Test", content: "TEST GIỮA KHÓA 2", type: "Exam", refs: []}
+  - {num: 43, date: "28/12/2026", book: A2-1, topic: "1 Tôi và Gia đình", content: "Bài 1 Katsudoo + Bài 1 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-01]}
+  - {num: 44, date: "30/12/2026", book: A2-1, topic: "1 Tôi và Gia đình", content: "Bài 1 Rikai + Bài 2 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-01, marugoto-a2-1/bai-02]}
+  - {num: 45, date: "04/01/2027", book: A2-1, topic: "1 Tôi và Gia đình", content: "Bài 2 Katsudoo + Bài 2 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-02]}
+  - {num: 46, date: "06/01/2027", book: A2-1, topic: "2 Các mùa và thời tiết", content: "Bài 3 Katsudoo + Bài 3 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-03]}
+  - {num: 47, date: "08/01/2027", book: A2-1, topic: "2 Các mùa và thời tiết", content: "Bài 3 Rikai + Bài 4 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-03, marugoto-a2-1/bai-04]}
+  - {num: 48, date: "11/01/2027", book: A2-1, topic: "2 Các mùa và thời tiết", content: "Bài 4 Katsudoo + Bài 4 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-04]}
+  - {num: 49, date: "13/01/2027", book: A2-1, topic: "Ôn tập", content: "ÔN TỔNG HỢP + KIẾN THỨC BỔ SUNG (5)", type: "Guides/Review", refs: [ktbs-5]}
+  - {num: 50, date: "15/01/2027", book: A2-1, topic: "Ôn tập", content: "KIẾN THỨC BỔ SUNG (5) + Bài 5 Katsudoo", type: "Guides/Review, Concept/Lecture", refs: [marugoto-a2-1/bai-05, ktbs-5]}
+  - {num: 51, date: "18/01/2027", book: A2-1, topic: "3 Thành phố của tôi", content: "Bài 5 Katsudoo + Bài 5 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-05]}
+  - {num: 52, date: "20/01/2027", book: A2-1, topic: "3 Thành phố của tôi", content: "Bài 6 Katsudoo + Bài 6 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-06]}
+  - {num: 53, date: "22/01/2027", book: A2-1, topic: "3 Thành phố của tôi", content: "Bài 6 Rikai + Bài 7 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-06, marugoto-a2-1/bai-07]}
+  - {num: 54, date: "25/01/2027", book: A2-1, topic: "4 Đi ra ngoài", content: "Bài 7 Katsudoo + Bài 7 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-07]}
+  - {num: 55, date: "27/01/2027", book: A2-1, topic: "4 Đi ra ngoài", content: "Bài 8 Katsudoo + Bài 8 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-08]}
+  - {num: 56, date: "29/01/2027", book: A2-1, topic: "4 Đi ra ngoài", content: "Bài 8 Rikai + ÔN TỔNG HỢP", type: "Concept/Lecture, Guides/Review", refs: [marugoto-a2-1/bai-08]}
+  - {num: 57, date: "01/02/2027", book: A2-1, topic: "Ôn tập", content: "ÔN TỔNG HỢP + Bài 9 Katsudoo", type: "Guides/Review, Concept/Lecture", refs: [marugoto-a2-1/bai-09]}
+  - {num: 58, date: "03/02/2027", book: A2-1, topic: "5 Ngôn ngữ và văn hóa nước ngoài", content: "Bài 9 Rikai + Bài 10 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-09, marugoto-a2-1/bai-10]}
+  - {num: 59, date: "12/02/2027", book: A2-1, topic: "5 Ngôn ngữ và văn hóa nước ngoài", content: "Bài 10 Katsudoo + Bài 10 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-10]}
+  - {num: 60, date: "15/02/2027", book: A2-1, topic: "5 Ngôn ngữ và văn hóa nước ngoài", content: "Bài 10 Rikai + KIẾN THỨC BỔ SUNG (6)", type: "Concept/Lecture, Guides/Review", refs: [marugoto-a2-1/bai-10, ktbs-6]}
+  - {num: 61, date: "17/02/2027", book: A2-1, topic: "Ôn tập", content: "ÔN TỔNG HỢP", type: "Guides/Review", refs: []}
+  - {num: 62, date: "19/02/2027", book: A2-1, topic: "Ôn tập", content: "ÔN TỔNG HỢP", type: "Guides/Review", refs: []}
+  - {num: 63, date: "22/02/2027", book: A2-1, topic: "Test", content: "TEST CUỐI KHÓA", type: "Exam", refs: []}
