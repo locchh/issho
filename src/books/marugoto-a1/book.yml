@@ -7,6 +7,7 @@ id: marugoto-a1
 title: Marugoto Starter (A1)
 short: A1
 cefr: A1
+order: 1
 topics:
   - num: 1
     title: Tiếng Nhật

@@ -1,0 +1,31 @@
+# Nhập môn: kana and basic phrases, studied before Marugoto A1 Bài 3.
+# Source: the my-nihongo app (not Marugoto). Words and phrases already in Marugoto notes were removed.
+id: nhap-mon
+title: "Nhập môn: chữ kana và câu cơ bản"
+short: Nhập môn
+order: 0
+topics:
+  - num: 1
+    title: Chữ kana
+    theme: bảng chữ, quy tắc âm, từ luyện đọc
+    lessons:
+      - num: 1
+        ja: "ひらがな・カタカナ"
+        vi: Bảng chữ kana
+        desc:
+          kana: "139 chữ — hiragana, katakana, romaji, cách viết khác; cơ bản, âm đục, âm bán đục, âm ghép, katakana mở rộng"
+          rikai: "長音 trường âm (hiragana, katakana); 促音 âm ngắt (hiragana, katakana)"
+      - num: 2
+        ja: "ことば"
+        vi: Từ luyện đọc kana
+        desc:
+          tu-vung: "151 từ — từ ngắn để luyện đọc hiragana và katakana, kèm emoji"
+  - num: 2
+    title: Câu giao tiếp
+    theme: chào hỏi, giới thiệu, cảm ơn, xin lỗi, chia tay
+    lessons:
+      - num: 3
+        ja: "かいわ"
+        vi: Câu giao tiếp cơ bản
+        desc:
+          rikai: "41 câu: chào hỏi; giới thiệu bản thân; hỏi thăm sức khỏe; cảm ơn và xin lỗi; chia tay; ăn uống (kèm sắc thái thân mật / trung tính / lịch sự)"

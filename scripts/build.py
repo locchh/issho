@@ -21,7 +21,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
-NOTE_FILES = [("tu-vung", "Từ vựng"), ("kanji", "Kanji"), ("rikai", "Ngữ pháp"), ("tu-vung-tong-hop", "Từ vựng tổng hợp")]
+NOTE_FILES = [("kana", "Bảng chữ kana"), ("tu-vung", "Từ vựng"), ("kanji", "Kanji"), ("rikai", "Ngữ pháp"), ("tu-vung-tong-hop", "Từ vựng tổng hợp")]
 ALLOWED_NOTES = {f"{k}.md" for k, _ in NOTE_FILES}
 MAX_PAGE_BYTES = 80_000  # ChatGPT may cut long pages; warn before that happens
 STYLE = ("body{max-width:46rem;margin:0 auto;padding:1rem;font:16px/1.6 system-ui,sans-serif}"
@@ -65,6 +65,8 @@ def auto_desc(key, text):
         return f"{len(rows)} từ"
     if key == "kanji":
         return " ".join(r.replace("*", "") for r in rows)
+    if key == "kana":
+        return f"{len(rows)} chữ"
     heads = re.findall(r"^### Ngữ pháp:\s*(.+)$", text, re.M)
     return "; ".join(heads)
 
@@ -146,6 +148,7 @@ for path in sorted(SRC.glob("books/*/book.yml")):
         if f"{b['id']}/{d.name}" not in lessons:
             errors.append(f"{url_of(d)}: folder not listed in {url_of(path)}")
     books.append(b)
+books.sort(key=lambda b: b.get("order", 99))  # book.yml "order": position on the home page and in llms.txt
 book_by_id = {b["id"]: b for b in books}
 
 courses = []

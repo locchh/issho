@@ -29,7 +29,7 @@ Cách đọc tài liệu này (dành cho AI):
 
 - [Trang khóa học: lịch học, bài test](/courses/jn5v-hcm26-07/): 63 buổi
 - [Syllabus](/courses/jn5v-hcm26-07/syllabus.md): thông tin khóa học, mục tiêu, nội dung, phân bổ thời lượng, cách đánh giá, giáo trình và link tham khảo
-- [Test giữa khóa 1 — 13/11/2026](/courses/jn5v-hcm26-07/test-giua-khoa-1.html): các bài đã học trước bài test: A1 Bài 3–10; KTBS 1–2
+- [Test giữa khóa 1 — 13/11/2026](/courses/jn5v-hcm26-07/test-giua-khoa-1.html): các bài đã học trước bài test: Nhập môn Bài 1–3; A1 Bài 3–10; KTBS 1–2
 - [Test giữa khóa 2 — 25/12/2026](/courses/jn5v-hcm26-07/test-giua-khoa-2.html): các bài đã học trước bài test: A1 Bài 11–18; KTBS 3–4
 - [Test cuối khóa — 22/02/2027](/courses/jn5v-hcm26-07/test-cuoi-khoa.html): các bài đã học trước bài test: A2-1 Bài 1–10; KTBS 5–6
 - [Kiến thức bổ sung 1 — toàn bộ trên một trang](/courses/jn5v-hcm26-07/ktbs-1.html)
@@ -44,6 +44,22 @@ Cách đọc tài liệu này (dành cho AI):
 ## Ôn thi JLPT N5
 
 - [Fundamentals & Cores](/jlpt/n5/fundamentals-cores.md): nền tảng dùng xuyên suốt (chữ viết, chia từ loại, trợ từ, こ・そ・あ・ど, từ để hỏi, số và thời gian) và 16 mẫu câu cốt lõi Bài 3–10, KTBS 1–2, cần trước khi học Bài 11–18
+
+## Nhập môn · Topic 1: Chữ kana
+
+Bài 1 「ひらがな・カタカナ」 (Bảng chữ kana) và Bài 2 「ことば」 (Từ luyện đọc kana): bảng chữ, quy tắc âm, từ luyện đọc.
+
+- [Topic 1 — toàn bộ trên một trang](/books/nhap-mon/topic-01.html)
+- [Bài 1 — Bảng chữ kana](/books/nhap-mon/bai-01/kana.md): 139 chữ — hiragana, katakana, romaji, cách viết khác; cơ bản, âm đục, âm bán đục, âm ghép, katakana mở rộng
+- [Bài 1 — Ngữ pháp](/books/nhap-mon/bai-01/rikai.md): 長音 trường âm (hiragana, katakana); 促音 âm ngắt (hiragana, katakana)
+- [Bài 2 — Từ vựng](/books/nhap-mon/bai-02/tu-vung.md): 151 từ — từ ngắn để luyện đọc hiragana và katakana, kèm emoji
+
+## Nhập môn · Topic 2: Câu giao tiếp
+
+Bài 3 「かいわ」 (Câu giao tiếp cơ bản): chào hỏi, giới thiệu, cảm ơn, xin lỗi, chia tay.
+
+- [Topic 2 — toàn bộ trên một trang](/books/nhap-mon/topic-02.html)
+- [Bài 3 — Ngữ pháp](/books/nhap-mon/bai-03/rikai.md): 41 câu: chào hỏi; giới thiệu bản thân; hỏi thăm sức khỏe; cảm ơn và xin lỗi; chia tay; ăn uống (kèm sắc thái thân mật / trung tính / lịch sự)
 
 ## A1 · Topic 2: Tôi
 

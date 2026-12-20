@@ -8,7 +8,7 @@ short: JN5V_HCM26_07
 level: N5
 status: active        # active | done
 period: 21/09/2026 – 22/02/2027
-books: [marugoto-a1, marugoto-a2-1]
+books: [nhap-mon, marugoto-a1, marugoto-a2-1]
 links:
   - title: Padlet của lớp
     url: https://padlet.com/subaruu3308/n5-virtual-jn5v_hcm26_07-onl-s023uo219izkqdarem75
@@ -36,11 +36,11 @@ tests:
   - {id: test-giua-khoa-2, session: 42, title: Test giữa khóa 2}
   - {id: test-cuoi-khoa, session: 63, title: Test cuối khóa}
 sessions:
-  - {num: 1, date: "21/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Konnichiha (Katsudoo) + Hiragana 1 Rikai", type: "Concept/Lecture", refs: []}
-  - {num: 2, date: "23/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Hiragana 2 Rikai", type: "Concept/Lecture", refs: []}
-  - {num: 3, date: "25/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Hiragana 3 Katsudoo", type: "Concept/Lecture", refs: []}
-  - {num: 4, date: "28/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Katakana 1 Rikai", type: "Concept/Lecture", refs: []}
-  - {num: 5, date: "30/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Katakana 2 Rikai", type: "Concept/Lecture", refs: []}
+  - {num: 1, date: "21/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Konnichiha (Katsudoo) + Hiragana 1 Rikai", type: "Concept/Lecture", refs: [nhap-mon/bai-03, nhap-mon/bai-01]}
+  - {num: 2, date: "23/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Hiragana 2 Rikai", type: "Concept/Lecture", refs: [nhap-mon/bai-01]}
+  - {num: 3, date: "25/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Hiragana 3 Katsudoo", type: "Concept/Lecture", refs: [nhap-mon/bai-01, nhap-mon/bai-02]}
+  - {num: 4, date: "28/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Katakana 1 Rikai", type: "Concept/Lecture", refs: [nhap-mon/bai-01]}
+  - {num: 5, date: "30/09/2026", book: A1, topic: "1 Tiếng Nhật", content: "Katakana 2 Rikai", type: "Concept/Lecture", refs: [nhap-mon/bai-01, nhap-mon/bai-02]}
   - {num: 6, date: "02/10/2026", book: A1, topic: "1 Tiếng Nhật", content: "ÔN TẬP TỔNG HỢP", type: "Guides/Review", refs: []}
   - {num: 7, date: "05/10/2026", book: A1, topic: "2 Tôi", content: "Bài 3 Katsudoo + Bài 3 Rikai", type: "Concept/Lecture", refs: [marugoto-a1/bai-03]}
   - {num: 8, date: "07/10/2026", book: A1, topic: "2 Tôi", content: "Bài 3 Rikai + Bài 4 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a1/bai-03, marugoto-a1/bai-04]}
