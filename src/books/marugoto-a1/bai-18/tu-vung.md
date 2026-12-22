@@ -22,3 +22,14 @@
 | 18 | おしょうがつ（お正月） | おしょうがつ￣ | Oshougatsu | Tết, năm mới | Danh từ |
 | 19 | はつもうで（初詣） | はつ￢もうで | Hatsumoude | Đi lễ (đền, chùa) đầu năm | Danh từ |
 | 20 | よやく（予約） | よやく￣ | Yoyaku | Đặt trước | Danh từ |
+| 21 | ひがしぐち（東口） | ひがしぐち￣ | Higashiguchi | Cửa phía đông (nhà ga) | Danh từ |
+| 22 | ほっかいどう（北海道） | ほっか￢いどう | Hokkaidou | Hokkaido (tỉnh, đảo phía bắc Nhật Bản) | Danh từ |
+| 23 | かんさい（関西） | か￢んさい | Kansai | Vùng Kansai (Osaka, Kyoto, Nara…) | Danh từ |
+| 24 | おおさか（大阪） | おおさか￣ | Oosaka | Osaka (thành phố ở vùng Kansai) | Danh từ |
+| 25 | かんさいべん（関西弁） | かんさいべん￣ | Kansaiben | Giọng, tiếng địa phương vùng Kansai | Danh từ |
+| 26 | パソコン | パソコン￣ | Pasokon | Máy tính cá nhân | Danh từ |
+| 27 | こうやって | こうやって￣ | Kouyatte | Làm như thế này | Phó từ |
+| 28 | キャンプ | キャ￢ンプ | Kyanpu | Cắm trại | Danh từ |
+| 29 | アイスコーヒー | アイスコ￢ーヒー | Aisu koohii | Cà phê đá | Danh từ |
+| 30 | ぼうねんかい（忘年会） | ぼうね￢んかい | Bounenkai | Tiệc cuối năm | Danh từ |
+| 31 | やくそく（約束） | やくそく￣ | Yakusoku | Cuộc hẹn, lời hứa | Danh từ |

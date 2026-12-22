@@ -240,3 +240,88 @@ Buổi 38: Bài 18 Rikai và ôn Topic 8–9.
 - きょうは　さむいです。: Hôm nay trời lạnh.
 - つめたい　みず: Nước lạnh.
 - ベトナムの　きゅうしょうがつ: Tết âm lịch Việt Nam.
+
+### Ngữ pháp: V てください（hãy làm…）
+
+**Câu cơ bản:**
+- まっすぐ　いってください。  
+  Massugu itte kudasai.  
+  Hãy đi thẳng.
+
+**Cách dùng:** Nhờ hoặc hướng dẫn người khác làm gì, ví dụ khi chỉ đường. Động từ chia thể て ＋ ください.
+
+**Mẫu câu 1:**
+- それから、みぎに　まがってください。  
+  Sorekara, migi ni magatte kudasai.  
+  Sau đó hãy rẽ phải.
+
+**Giải thích:**
+
+| Vます | V てください | Nghĩa |
+|---|---|---|
+| いきます（行きます） | いってください | Hãy đi |
+| まがります（曲がります） | まがってください | Hãy rẽ |
+| おしえます（教えます） | おしえてください | Hãy chỉ cho tôi |
+
+### Tổng kết (21/12/2026)
+
+Buổi 40: ôn tập trước Test giữa khóa 2.
+
+**Câu luyện Kanji** (xem thêm các câu ở Bài 16):
+- 東口はこちらです。（ひがしぐちはこちらです。）: Cửa phía đông ở phía này.
+- 大阪は関西弁で話します。（おおさかはかんさいべんではなします。）: Ở Osaka, người ta nói giọng Kansai.
+- 今年北海道に行きます。（ことしほっかいどうにいきます。）: Năm nay tôi đi Hokkaido.
+- 東京はきれいです。（とうきょうはきれいです。）: Tokyo đẹp.
+- 出口はどこですか。（でぐちはどこですか。）: Lối ra ở đâu?
+- 毎日本を読みます。（まいにちほんをよみます。）: Mỗi ngày tôi đọc sách.
+- 今年は旅行に行きます。（ことしはりょこうにいきます。）: Năm nay tôi đi du lịch.
+- 今日彼女に会います。（きょうかのじょにあいます。）: Hôm nay tôi gặp bạn gái.
+- 明日は休みです。会社に行きません。（あしたはやすみです。かいしゃにいきません。）: Ngày mai nghỉ. Tôi không đến công ty.
+- 来年日本で勉強します。（らいねんにほんでべんきょうします。）: Năm sau tôi học ở Nhật.
+- 夏休みに何をしますか。（なつやすみになにをしますか。）: Nghỉ hè bạn làm gì?
+
+**Luyện dịch hội thoại** (bản dịch đề xuất, không phải đáp án của giáo viên; hội thoại về sở thích: xem Bài 11):
+
+Hội thoại 1: Kế hoạch
+- A: らいげつ、にほんに　りょこうに　いきます。  
+  Tháng sau tôi sang Nhật du lịch.
+- B: いいですね。  
+  Thích nhỉ.
+
+Hội thoại 2: Ngày nghỉ
+- A: らいしゅうの　やすみの　ひに　なにを　しますか。  
+  Ngày nghỉ tuần sau bạn làm gì?
+- B: なにも　しません。いえで　ゆっくりします。  
+  Tôi không làm gì cả. Tôi nghỉ ở nhà.
+
+Hội thoại 3: Tiệc cuối năm
+- A: かいしゃの　ぼうねんかいに　いきますか。  
+  Anh có đi tiệc cuối năm của công ty không?
+- B: いいえ、いきません。やくそくが　ありますから。  
+  Không, tôi không đi. Vì tôi có hẹn.
+
+Hội thoại 4: Chỉ đường
+- ここから　まっすぐ　いってください。それから、みぎに　まがってください。ホテルは　ひだりに　あります。  
+  Từ đây hãy đi thẳng. Sau đó rẽ phải. Khách sạn ở bên trái.
+
+Hội thoại 5: Quà sinh nhật
+- A: たんじょうびに　なにを　もらいましたか。  
+  Sinh nhật bạn đã nhận được gì?
+- B: とても　かわいい　Tシャツを　もらいました。  
+  Tôi nhận được một chiếc áo phông rất dễ thương.
+
+Hội thoại 6: Đồng hồ
+- A: かっこいい　とけいですね。だれから　もらいましたか。  
+  Đồng hồ ngầu quá. Bạn nhận từ ai vậy?
+- B: あ、これは　おおさかで　かいました。  
+  À, cái này tôi mua ở Osaka.
+
+Hội thoại 7: Mong muốn
+- A: なにが　ほしいですか。  
+  Bạn muốn có gì?
+- B: しろい　シャツが　ほしいです。  
+  Tôi muốn có áo sơ mi trắng.
+- A: なにを　のみたいですか。  
+  Bạn muốn uống gì?
+- B: うーん、アイスコーヒーを　のみたいです。  
+  Ừm, tôi muốn uống cà phê đá.
