@@ -165,6 +165,9 @@ Bài 17 「たのしかったです」 (Chuyến đi rất vui) và Bài 18 「�
 Bài 1 「東京に すんでいます」 (Đang sống tại Tokyo) và Bài 2 「しゅみは クラシックを 聞くことです」 (Sở thích của tôi là nghe nhạc cổ điển).
 
 - [Topic 1 — toàn bộ trên một trang](/books/marugoto-a2-1/topic-01.html)
+- [Bài 1 — Từ vựng](/books/marugoto-a2-1/bai-01/tu-vung.md): 15 từ — sinh sống, làm việc, dạy, nói, giới thiệu, công việc, gia đình, họ hàng
+- [Bài 1 — Kanji](/books/marugoto-a2-1/bai-01/kanji.md): 私 父 子 男 女
+- [Bài 1 — Ngữ pháp](/books/marugoto-a2-1/bai-01/rikai.md): 3 nhóm động từ; thể て; V て います; Nơi sống に すんでいます／Nơi làm việc で はたらいています; tổng kết 23/12
 - [Bài 1 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-01/tu-vung-tong-hop.md): 23 từ — họ hàng, gia đình, công việc, kết hôn
 - [Bài 2 — Từ vựng tổng hợp](/books/marugoto-a2-1/bai-02/tu-vung-tong-hop.md): 29 từ — sở thích, giới thiệu bản thân
 
