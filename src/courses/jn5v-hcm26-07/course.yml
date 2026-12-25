@@ -77,7 +77,7 @@ sessions:
   - {num: 39, date: "18/12/2026", book: A1, topic: "Ôn tập", content: "ÔN TỔNG HỢP + KIẾN THỨC BỔ SUNG (4)", type: "Guides/Review", refs: [ktbs-4]}
   - {num: 40, date: "21/12/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TRƯỚC TEST", type: "Guides/Review", refs: [marugoto-a1/bai-18]}
   - {num: 41, date: "23/12/2026", book: A1, topic: "Ôn tập", content: "ÔN TẬP TRƯỚC TEST", type: "Guides/Review", refs: []}
-  - {num: 42, date: "25/12/2026", book: A1, topic: "Test", content: "TEST GIỮA KHÓA 2", type: "Exam", refs: []}
+  - {num: 42, date: "04/01/2027", book: A1, topic: "Test", content: "TEST GIỮA KHÓA 2", type: "Exam", refs: []}
   - {num: 43, date: "28/12/2026", book: A2-1, topic: "1 Tôi và Gia đình", content: "Bài 1 Katsudoo + Bài 1 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-01]}
   - {num: 44, date: "30/12/2026", book: A2-1, topic: "1 Tôi và Gia đình", content: "Bài 1 Rikai + Bài 2 Katsudoo", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-01, marugoto-a2-1/bai-02]}
   - {num: 45, date: "04/01/2027", book: A2-1, topic: "1 Tôi và Gia đình", content: "Bài 2 Katsudoo + Bài 2 Rikai", type: "Concept/Lecture", refs: [marugoto-a2-1/bai-02]}
