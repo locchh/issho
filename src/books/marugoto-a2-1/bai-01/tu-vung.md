@@ -17,3 +17,9 @@
 | 13 | おば | おば￣ | Oba | Cô, dì, bác gái (của mình) | Danh từ |
 | 14 | むすこ（息子） | むすこ￣ | Musuko | Con trai (của mình) | Danh từ |
 | 15 | むすめ（娘） | むすめ￢ | Musume | Con gái (của mình) | Danh từ |
+| 16 | なんで | な￢んで | Nande | Tại sao (thân mật; lịch sự hơn: どうして) | Từ để hỏi |
+| 17 | どのぐらい／どのくらい | どのぐらい￣／どのくらい￣ | Dono gurai / Dono kurai | Bao lâu, khoảng bao nhiêu | Từ để hỏi |
+| 18 | だいたい | だいたい￣ | Daitai | Ước chừng, khoảng | Phó từ |
+| 19 | で、～ | で￢ | De | Vậy thì… (nối tiếp hội thoại) | Liên từ |
+| 20 | おきます（置きます） | おきま￢す | Okimasu | Đặt, để (khác với 起きます: thức dậy) | Động từ |
+| 21 | まちます（待ちます） | まちま￢す | Machimasu | Đợi, chờ | Động từ |

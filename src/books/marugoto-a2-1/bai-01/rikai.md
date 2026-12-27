@@ -86,3 +86,57 @@
 | Kanji | Mới: 私 父 子 男 女; ôn lại: 母 (A1 Bài 15) |
 
 - Ưu tiên ôn tập: nhận biết nhóm động từ và luyện chia thể て cho các động từ đã học từ A1.
+
+### Ngữ pháp: Phân biệt おきます（置きます）và おきます（起きます）
+
+**Câu cơ bản:**
+- テーブルの　うえに　かばんを　おいてください。  
+  Teeburu no ue ni kaban o oite kudasai.  
+  Hãy đặt cặp sách lên mặt bàn.
+
+**Cách dùng:** Hai động từ đọc giống nhau ở thể ます nhưng khác nhóm, nên thể て khác nhau.
+
+**Giải thích:**
+
+| Kanji | Kana | Nghĩa | Nhóm | Thể て |
+|---|---|---|---|---|
+| 置きます | おきます | Đặt, để | 1 | おいて |
+| 起きます | おきます | Thức dậy | 2 | おきて |
+
+### Tổng kết (25/12/2026)
+
+**Câu yêu cầu với ～てください** (mẫu câu: xem A1 Bài 18):
+- にほんごで　かいてください。  
+  Nihongo de kaite kudasai.  
+  Hãy viết bằng tiếng Nhật.
+- ちょっと　まってください。  
+  Chotto matte kudasai.  
+  Hãy đợi một chút.
+- ゆっくり　はなしてください。  
+  Yukkuri hanashite kudasai.  
+  Hãy nói chậm.
+- ここに　なまえを　かいてください。  
+  Koko ni namae o kaite kudasai.  
+  Hãy viết tên ở đây.
+- あるいて　がっこうに　いってください。  
+  Aruite gakkou ni itte kudasai.  
+  Hãy đi bộ đến trường.
+
+**Luyện chia thể て với động từ A1:**
+
+| Vます | Nghĩa | Thể て | Yêu cầu | ～ています |
+|---|---|---|---|---|
+| よみます | Đọc | よんで | よんでください | よんでいます |
+| まちます | Đợi | まって | まってください | まっています |
+| おきます（置きます） | Đặt | おいて | おいてください | おいています |
+| かえります | Về | かえって | かえってください | かえっています |
+| はいります | Vào | はいって | はいってください | はいっています |
+| あびます | Tắm | あびて | あびてください | あびています |
+| ねます | Ngủ | ねて | ねてください | ねています |
+
+- かえっています、はいっています thường chỉ trạng thái (đã về, đang ở trong), không phải "đang về", "đang vào".
+
+**Bài luyện nghe và đọc hiểu:**
+- Yoshida đi làm bằng tàu điện, mất khoảng 30 phút.
+- Joy đi học tiếng Nhật bằng xe đạp, mất khoảng 40 phút.
+- Đọc email giữa Ryou và ông bà về chuyến đi Hiroshima và việc học tiếng Nhật.
